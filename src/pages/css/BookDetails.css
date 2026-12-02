@@ -1,0 +1,38 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.details-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.details-cover {
+  width: 260px;
+  max-width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.details-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.details-info h2 {
+  margin-top: 0;
+}
+
+.details-description {
+  line-height: 1.6;
+  white-space: pre-line;
+}
